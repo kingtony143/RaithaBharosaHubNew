@@ -1,0 +1,68 @@
+<resources>
+    <string name="app_name">ರೈತ-ಭರವಸೆ ಹಬ್</string>
+    <string name="welcome_back">ಮತ್ತೆ ಸ್ವಾಗತ</string>
+    <string name="create_account">ಖಾತೆ ರಚಿಸಿ</string>
+    <string name="username">ಬಳಕೆದಾರರ ಹೆಸರು</string>
+    <string name="password">ಪಾಸ್‌ವರ್ಡ್</string>
+    <string name="select_crop">ಪ್ರಾಥಮಿಕ ಬೆಳೆಯನ್ನು ಆರಿಸಿ</string>
+    <string name="register">ನೋಂದಾಯಿಸಿ</string>
+    <string name="login">ಲಾಗಿನ್</string>
+    <string name="have_account">ಈಗಾಗಲೇ ಖಾತೆ ಇದೆಯೇ? ಲಾಗಿನ್ ಮಾಡಿ</string>
+    <string name="no_account">ಖಾತೆ ಇಲ್ಲವೇ? ನೋಂದಾಯಿಸಿ</string>
+    <string name="welcome_farmer">ಸ್ವಾಗತ, %s</string>
+    <string name="crop_label">ಬೆಳೆ: %s</string>
+    <string name="sowing_index">ಬಿತ್ತನೆ ಸೂಚ್ಯಂಕ</string>
+    <string name="moisture_level">ಮಣ್ಣಿನ ತೇವಾಂಶ: %d%%</string>
+    <string name="input_nav">ಮಾಹಿತಿ</string>
+    <string name="plan_nav">ಯೋಜನೆ</string>
+    <string name="history_nav">ಇತಿಹಾಸ</string>
+    <string name="input_title">ಮಾಹಿತಿ ಕೇಂದ್ರ</string>
+    <string name="input_desc">ಮಣ್ಣಿನ ಪರೀಕ್ಷೆಯ ಫಲಿತಾಂಶಗಳನ್ನು ದಾಖಲಿಸಿ.</string>
+    <string name="save_return">ಉಳಿಸಿ ಮತ್ತು ಹಿಂತಿರುಗಿ</string>
+    <string name="plan_title">ಕೃಷಿ ಪಂಚಾಂಗ</string>
+    <string name="history_title">ಬೆಳೆ ಇತಿಹಾಸ</string>
+    <string name="back_dashboard">ಡ್ಯಾಶ್‌ಬೋರ್ಡ್‌ಗೆ ಹಿಂತಿರುಗಿ</string>
+    <string name="logout">ಲಾಗ್ ಔಟ್</string>
+    <string name="analyze">ವಿಶ್ಲೇಷಿಸಿ</string>
+
+    <!-- Agronomy Advice -->
+    <string name="advice_perfect">ಸಮತೋಲಿತ N-P-K ಮಟ್ಟಗಳು. ಮಣ್ಣಿನ ಆರೋಗ್ಯ ಅತ್ಯುತ್ತಮವಾಗಿದೆ.</string>
+    <string name="advice_low_n">ಸಾರಜನಕ (Nitrogen) ಕಡಿಮೆಯಿದೆ. ಯೂರಿಯಾ ಬಳಕೆಯನ್ನು ಪರಿಗಣಿಸಿ.</string>
+    <string name="advice_low_p">ರಂಜಕ (Phosphorus) ಕಡಿಮೆಯಿದೆ. DAP ಬಳಸಲು ಪರಿಗಣಿಸಿ.</string>
+    <string name="advice_low_k">ಪೊಟ್ಯಾಸಿಯಮ್ ಕಡಿಮೆಯಿದೆ. ಪೊಟ್ಯಾಶ್ ಗೊಬ್ಬರವನ್ನು ಹಾಕಿ.</string>
+    <string name="advice_general">ಒಟ್ಟಾರೆ ಫಲವತ್ತತೆಯನ್ನು ಸುಧಾರಿಸಲು ಸಾವಯವ ಗೊಬ್ಬರ ಬಳಸಿ.</string>
+
+    <!-- Error Messages -->
+    <string name="err_empty_username">ಬಳಕೆದಾರರ ಹೆಸರು ಖಾಲಿ ಇರಬಾರದು</string>
+    <string name="err_weak_password">ಪಾಸ್‌ವರ್ಡ್ ಕನಿಷ್ಠ 8 ಅಕ್ಷರಗಳು ಮತ್ತು ಸಂಖ್ಯೆಗಳನ್ನು ಹೊಂದಿರಬೇಕು</string>
+    <string name="err_no_crop">ದಯವಿಟ್ಟು ಒಂದು ಬೆಳೆಯನ್ನು ಆರಿಸಿ</string>
+    <string name="err_invalid_input">ಮೌಲ್ಯಗಳು 0 ಮತ್ತು 100 ರ ನಡುವೆ ಇರಬೇಕು</string>
+
+    <!-- History -->
+    <string name="no_history">ಯಾವುದೇ ಇತಿಹಾಸ ಕಂಡುಬಂದಿಲ್ಲ. ಮೊದಲ ವಿಶ್ಲೇಷಣೆಯನ್ನು ಪ್ರಾರಂಭಿಸಿ!</string>
+    <string name="delete_record">ದಾಖಲೆಯನ್ನು ಅಳಿಸಿ</string>
+
+    <!-- Weather/Action Advice -->
+    <string name="weather_guide_title">%s ಬೆಳೆಗೆ 7-ದಿನಗಳ ಮಾರ್ಗದರ್ಶಿ</string>
+    <string name="advice_sugar_1">ಹೊಲದಲ್ಲಿ ಗುಂಡಿಗಳನ್ನು ಸಿದ್ಧಪಡಿಸಿ.</string>
+    <string name="advice_sugar_2">ಮಣ್ಣಿನ ಸಾರಜನಕವನ್ನು ಪರೀಕ್ಷಿಸಿ.</string>
+    <string name="advice_sugar_3">ಮಳೆ ವಿಳಂಬವಾದರೆ: ಹಸಿಗೊಬ್ಬರ ಬಳಸಿ.</string>
+    <string name="advice_sugar_4">ಹೆಚ್ಚು ನೀರಾವರಿ ಮಾಡಿ.</string>
+    <string name="advice_sugar_5">ಕೀಟಗಳ ಬಾಧೆಯನ್ನು ಪರೀಕ್ಷಿಸಿ.</string>
+    <string name="advice_sugar_6">ಕಳೆಗಳನ್ನು ತೆಗೆದುಹಾಕಿ.</string>
+    <string name="advice_sugar_7">ಪೊಟ್ಯಾಶ್ ಗೊಬ್ಬರ ನೀಡಿ.</string>
+
+    <string name="advice_paddy_1">ಬಿತ್ತನೆಗೆ ಮಣ್ಣನ್ನು ಹದಗೊಳಿಸಿ.</string>
+    <string name="advice_paddy_2">ನರ್ಸರಿಗೆ ನೀರು ಹಾಯಿಸಿ.</string>
+    <string name="advice_paddy_3">ನೀರಿನ ಮಟ್ಟವನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳಿ.</string>
+    <string name="advice_paddy_4">ಸಸಿಗಳನ್ನು ನಾಟಿ ಮಾಡಿ.</string>
+    <string name="advice_paddy_5">ಎಲೆ ಬ್ಲಾಸ್ಟ್ ರೋಗವನ್ನು ಗಮನಿಸಿ.</string>
+    <string name="advice_paddy_6">ಮೊದಲ ಹಂತದ ಗೊಬ್ಬರ ನೀಡಿ.</string>
+    <string name="advice_paddy_7">ಹೆಚ್ಚುವರಿ ನೀರನ್ನು ಹೊರಹಾಕಿ.</string>
+    <string name="advice_default">ಸಾಮಾನ್ಯ ಬೆಳೆ ನಿರ್ವಹಣೆ.</string>
+
+    <string name="change_crop">ಬೆಳೆಯನ್ನು ಬದಲಾಯಿಸಿ</string>
+    <string name="market_prices">ಮಾರುಕಟ್ಟೆ ಬೆಲೆಗಳು (ಕ್ವಿಂಟಲ್‌ಗೆ)</string>
+    <string name="enter_city">ನಗರದ ಹೆಸರನ್ನು ನಮೂದಿಸಿ</string>
+    <string name="update_location">ಸ್ಥಳವನ್ನು ನವೀಕರಿಸಿ</string>
+</resources>
